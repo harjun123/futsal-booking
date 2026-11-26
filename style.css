@@ -1,0 +1,154 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7f5;
+    color: #26352c;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #087443;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* CONTAINER */
+.container {
+    margin-top: 35px;
+}
+
+/* JUDUL */
+h2 {
+    color: #087443;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* CARD LAPANGAN */
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    background: white;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card h4 {
+    color: #087443;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: #087443;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: #055c35;
+}
+
+.btn-success {
+    background: #159957;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.btn-danger {
+    border-radius: 7px;
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 11px;
+    border: 1px solid #dce5df;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #159957;
+    box-shadow: 0 0 0 0.2rem rgba(21,153,87,0.15);
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* FORM CARD */
+.container .shadow {
+    border-radius: 15px;
+    border: none;
+}
+
+/* TABLE */
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: #087443;
+    color: white;
+}
+
+.table th,
+.table td {
+    padding: 13px;
+    vertical-align: middle;
+}
+
+.table tbody tr:hover {
+    background: #eaf7ef;
+}
+
+/* LINK */
+a {
+    text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container {
+        margin-top: 20px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    .table {
+        font-size: 12px;
+    }
+}
